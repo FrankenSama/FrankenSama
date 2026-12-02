@@ -32,5 +32,5 @@ I design, build and mod games, tools, and systems around ideas I believe are wor
 
 | 🎮 Franken's Enhancement Patches| 💻 Miscellaneous Software |
 | :---: | :---: |
-| A curated list of mods focused on fixes, enhancements and funsies. | A collection of different software and tools for different purposes. |
-| **[View the list →](https://github.com/stars/FrankenSama/lists/video-game-modifications)** | **[View the list →](https://github.com/stars/FrankenSama/lists/miscellaneous-software)** |
+| A collection of fixes and enhancements for a myriad of games. | A collection of different software and tools for different purposes. |
+| **[View the list →](https://github.com/stars/FrankenSama/lists/franken-s-enhancement-patches)** | **[View the list →](https://github.com/stars/FrankenSama/lists/miscellaneous-software)** |
