@@ -8,7 +8,7 @@
 
 **Game Designer, Software Engineer & Writer**
 
-I design and build games, tools, and systems around ideas I believe are worth tackling — and 9 times out of 10, they ship.
+I design, build and mod games, tools, and systems around ideas I believe are worth tackling — and 9 times out of 10, they ship.
 
 [![GitHub](https://img.shields.io/badge/GitHub-FrankenSama-181717?logo=github&logoColor=white)](https://github.com/FrankenSama)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/octavio-silva-designer/)
