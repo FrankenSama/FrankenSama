@@ -30,7 +30,7 @@ I design and build games, tools, and systems around ideas I believe are worth ta
 
 ### 🚀 Featured Projects
 
-| 🎮 Video Game Modifications | 💻 Miscellaneous Software |
+| 🎮 Franken's Enhancement Patches| 💻 Miscellaneous Software |
 | :---: | :---: |
 | A curated list of game mods focused on fixes, enhancements and funsies. | A collection of different software and tools for different purposes. |
 | **[View the list →](https://github.com/stars/FrankenSama/lists/video-game-modifications)** | **[View the list →](https://github.com/stars/FrankenSama/lists/miscellaneous-software)** |
